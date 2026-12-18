@@ -1,4 +1,4 @@
-## Hi, I'm Kyele 👋
+## Hello, I'm Kyele 
 
 I'm a recent Computer Science graduate from Georgia State University. I like building tools that turn messy real-world data into something people can actually use, and I'm especially interested in applied AI: putting models to work on practical problems and being honest about where they fall short.
 
